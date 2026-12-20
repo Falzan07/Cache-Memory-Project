@@ -1,0 +1,27 @@
+test_01_cold_miss_lalu_hit (__main__.TestCache.test_01_cold_miss_lalu_hit) ... ok
+test_02_spatial_locality_offset_berbeda_satu_blok (__main__.TestCache.test_02_spatial_locality_offset_berbeda_satu_blok) ... ok
+test_03_direct_mapped_konflik (__main__.TestCache.test_03_direct_mapped_konflik) ... ok
+test_04_two_way_menghindari_konflik_dua_blok (__main__.TestCache.test_04_two_way_menghindari_konflik_dua_blok) ... ok
+test_05_urutan_lru (__main__.TestCache.test_05_urutan_lru) ... ok
+test_06_victim_buffer_swap_penuh (__main__.TestCache.test_06_victim_buffer_swap_penuh) ... ok
+test_07_victim_buffer_penuh_fifo (__main__.TestCache.test_07_victim_buffer_penuh_fifo) ... ok
+test_08_alamat_batas_atas_dan_bawah (__main__.TestCache.test_08_alamat_batas_atas_dan_bawah) ... ok
+test_09_input_tidak_valid (__main__.TestCache.test_09_input_tidak_valid) ... ok
+test_10_konfigurasi_tidak_valid (__main__.TestCache.test_10_konfigurasi_tidak_valid) ... ok
+test_11_konsistensi_statistik (__main__.TestCache.test_11_konsistensi_statistik) ... ok
+test_12_ukuran_blok_konsisten_kode_dan_readme (__main__.TestCache.test_12_ukuran_blok_konsisten_kode_dan_readme) ... ok
+test_13_csv_eksperimen_sama_dengan_hasil_program (__main__.TestCache.test_13_csv_eksperimen_sama_dengan_hasil_program) ... ok
+test_14_csv_victim_size_sama_dengan_hasil_program (__main__.TestCache.test_14_csv_victim_size_sama_dengan_hasil_program) ... ok
+test_15_rincian_biaya_konsisten (__main__.TestCache.test_15_rincian_biaya_konsisten) ... ok
+test_16_file_pendukung_yang_disebut_readme_tersedia (__main__.TestCache.test_16_file_pendukung_yang_disebut_readme_tersedia) ... ok
+test_17_access_bool_dan_float_ditolak (__main__.TestCache.test_17_access_bool_dan_float_ditolak) ... ok
+test_18_reset_mengosongkan_semua_keadaan (__main__.TestCache.test_18_reset_mengosongkan_semua_keadaan) ... ok
+test_19_validasi_konfigurasi_tambahan (__main__.TestCache.test_19_validasi_konfigurasi_tambahan) ... ok
+test_20_bit_penunjuk_fifo (__main__.TestCache.test_20_bit_penunjuk_fifo) ... ok
+test_21_klasifikasi_3c (__main__.TestCache.test_21_klasifikasi_3c) ... ok
+test_22_pembanding_4way_dan_csv (__main__.TestCache.test_22_pembanding_4way_dan_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.210s
+
+OK

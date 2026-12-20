@@ -1,0 +1,17 @@
+workload,desain,hit_rate_%,AMAT_siklus_model,bit_metadata,pembanding_tag
+sekuensial,Baseline: Direct-Mapped,75.0,6.0,1472,1
+sekuensial,Antara: 2-way LRU,75.0,6.0,1568,2
+sekuensial,Usulan: 2-way LRU + Victim Buffer(4),75.0,6.25,1686,6
+sekuensial,Alternatif: 4-way LRU,75.0,6.0,1680,4
+acak,Baseline: Direct-Mapped,49.42,11.116,1472,1
+acak,Antara: 2-way LRU,49.82,11.036,1568,2
+acak,Usulan: 2-way LRU + Victim Buffer(4),53.46,10.846,1686,6
+acak,Alternatif: 4-way LRU,49.78,11.044,1680,4
+konflik-2blok,Baseline: Direct-Mapped,0.0,21.0,1472,1
+konflik-2blok,Antara: 2-way LRU,99.9,1.02,1568,2
+konflik-2blok,Usulan: 2-way LRU + Victim Buffer(4),99.9,1.021,1686,6
+konflik-2blok,Alternatif: 4-way LRU,99.9,1.02,1680,4
+konflik-3blok,Baseline: Direct-Mapped,0.0,21.0,1472,1
+konflik-3blok,Antara: 2-way LRU,0.0,21.0,1568,2
+konflik-3blok,Usulan: 2-way LRU + Victim Buffer(4),99.9,3.019,1686,6
+konflik-3blok,Alternatif: 4-way LRU,99.9,1.02,1680,4

@@ -1,0 +1,4 @@
+desain,tag_bit_per_blok,bit_tag_utama,bit_valid,bit_lru,bit_victim,bit_fifo,bit_metadata_total,pembanding_tag,bit_data,metadata_per_data_%
+Baseline: Direct-Mapped,22,1408,64,0,0,0,1472,1,8192,17.97
+Antara: 2-way LRU,23,1472,64,32,0,0,1568,2,8192,19.14
+Usulan: 2-way LRU + Victim Buffer(4),23,1472,64,32,116,2,1686,6,8192,20.58
